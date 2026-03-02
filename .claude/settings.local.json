@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv --version:*)",
+      "Bash(curl:*)",
+      "Bash(sh:*)",
+      "Bash(source:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(env:*)",
+      "mcp__notionApi__API-post-search",
+      "mcp__notionApi__API-get-self",
+      "Bash(echo:*)",
+      "Bash(cat:*)",
+      "Bash(pip install:*)",
+      "Bash(npx --version:*)",
+      "Bash(npm show:*)",
+      "Bash(find:*)",
+      "Bash(npm pack:*)",
+      "Bash(tar:*)",
+      "Bash(sudo apt-get update:*)",
+      "Bash(sudo apt-get install:*)",
+      "Bash(npm install:*)",
+      "mcp__notionApi__API-post-page",
+      "mcp__notionApi__API-patch-block-children",
+      "mcp__notionApi__API-get-block-children",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_install",
+      "Bash(python3:*)",
+      "mcp__firecrawl-mcp__firecrawl_scrape",
+      "mcp__firecrawl-mcp__firecrawl_search",
+      "mcp__fetch__fetch",
+      "WebFetch(domain:)",
+      "WebFetch(domain:linux.do)",
+      "Bash(tree:*)",
+      "Bash(python:*)",
+      "Bash(git add:*)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}
